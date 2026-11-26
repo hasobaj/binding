@@ -8,19 +8,19 @@
 --font-highlight: camera;
 --font-highlight-reg: camera-reg;
 
---font-size-base:1.2rem;
---font-size-sm: calc(var(--font-size-base)/2);
+--font-size-base:1.3rem;
+--font-size-sm: calc(var(--font-size-base)*0.75);
 --font-size-md: var(--font-size-base);
---font-size-lg: calc(var(--font-size-base)*2.2);
---font-size-xl: calc(var(--font-size-base)*2.5);
---font-size-xxl: calc(var(--font-size-base)*5);
+--font-size-lg: calc(var(--font-size-base)*1.5);
+--font-size-xl: calc(var(--font-size-base)*2);
+--font-size-xxl: calc(var(--font-size-base)*3);
 
 --spacing-base: 1cap;
 --spacing-md: var(--spacing-base);
---spacing-lg: calc(var(--spacing-base)*1.8);
---spacing-xl: calc(var(--spacing-base)*2.5);
---spacing-xxl: calc(var(--spacing-base)*7);
---spacing-xxxl: calc(var(--spacing-base)*10);
+--spacing-lg: calc(var(--spacing-base)*1.5);
+--spacing-xl: calc(var(--spacing-base)*2);
+--spacing-xxl: calc(var(--spacing-base)*3);
+--spacing-xxxl: calc(var(--spacing-base)*4);
 }
 
 @font-face{
@@ -45,15 +45,10 @@
 
 
 html{
-	font-family: var(--font-main);
-	font-size: var(--font-size-base);
-	line-height: var(--spacing-xl);
-	padding-inline: var(--spacing-xl);
-	cursor: url("./img/circle.png");
-}
-
-body{
 	color: var(--color-main);
+	font-family: var(--font-main);
+	font-size: var(--font-size-md);
+	line-height: var(--spacing-xl);
 }
 
 header{
