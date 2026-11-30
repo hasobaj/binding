@@ -78,30 +78,43 @@ h1{
 }
 
 nav {
-	/* margin-block-start: var(--font-size-xl); */
 	display: flex;
 	flex-direction: column;
-	justify-content: flex-end;
-	height: 100%;
+	justify-content: center;
 
 	li{
-		padding-block: var(--spacing-xxl);
+		display: flex;
+		align-items: center;
+		justify-content: center;
 		text-transform: uppercase;
 		border: var(--color-main) solid 0.2rem;
 		box-sizing: border-box;
-		/* border: var(--color-secondary) solid 0.05rem; */
-		border-radius: 99rem;
 		font-size: var(--font-size-xl);
 		color: var(--color-secondary);
 		background-color: var(--color-main);
 		text-align: center;
-		margin: 0.05rem;
+		margin: var(--spacing-md);
+		block-size: 80vh;
+
+		&:first-child{
+			border-radius: 99rem;
+		}
+
+		&:nth-child(2){
+			border-radius: 99rem 0 99rem 99rem;
+		}
+
+		&:last-child{
+			border-radius: 99rem 0 0 99rem;
+		}
 
 		a{
 			text-decoration: none;
 		}
 	}
 }
+
+
 
 li:hover{
 	border: var(--color-brand) solid 0.2rem;
