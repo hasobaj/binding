@@ -62,45 +62,43 @@ html{
 		gap: var(--spacing-sm);
 		margin: var(--spacing-md);
 		align-items: center;
-	}
 
-	li{
-		font-size: var(--font-size-sm);
-		color: var(--color-secondary);
-		background-color: var(--color-main);
-		text-align: center;
-		display: grid;
-		align-items: center;
+		@media (width > 390px){
+			grid-template-columns: 1fr repeat(3, var(--font-size-xl));
+		}
 
-			&:first-child{
-				font-family: var(--font-highlight);
-				font-size: var(--font-size-sm);
-				align-self: stretch;
-				justify-self: start;
-				padding-inline: var(--spacing-lg);
-				justify-items: center;
-			}
+		li{
+			font-size: var(--font-size-sm);
+			color: var(--color-secondary);
+			background-color: var(--color-main);
+			text-align: center;
+			display: grid;
+			align-items: center;
 
-			&:nth-child(2){
-				border-radius: 99rem;
-				aspect-ratio: 1;
-			}
+				&:first-child{
+					font-family: var(--font-highlight);
+					font-size: var(--font-size-sm);
+					align-self: stretch;
+					justify-self: start;
+					padding-inline: var(--spacing-lg);
+					justify-items: center;
+				}
 
-			&:nth-child(3){
-				border-radius: 0 99rem 99rem 99rem;
-				aspect-ratio: 1;
-			}
+				&:nth-child(2){
+					border-radius: 99rem;
+					aspect-ratio: 1;
+				}
 
-			&:last-child{
-				border-radius: 99rem 0 0 99rem;
-				aspect-ratio: 1;
-			}
-	}
+				&:nth-child(3){
+					border-radius: 0 99rem 99rem 99rem;
+					aspect-ratio: 1;
+				}
 
-	@media (width > 390px){
-			ol{
-				grid-template-columns: 1fr repeat(3, var(--font-size-xl));
-			}
+				&:last-child{
+					border-radius: 99rem 0 0 99rem;
+					aspect-ratio: 1;
+				}
+		}
 	}
 
 
