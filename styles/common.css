@@ -52,7 +52,7 @@ html{
 	line-height: var(--spacing-xl);
 }
 
-header {
+.page-nav {
 	position: sticky;
 	top: var(--spacing-md);
 
