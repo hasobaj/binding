@@ -65,7 +65,7 @@ header {
 	}
 
 	li{
-		font-size: var(--font-size-md);
+		font-size: var(--font-size-sm);
 		color: var(--color-secondary);
 		background-color: var(--color-main);
 		text-align: center;
@@ -74,7 +74,7 @@ header {
 
 			&:first-child{
 				font-family: var(--font-highlight);
-				font-size: var(--font-size-md);
+				font-size: var(--font-size-sm);
 				align-self: stretch;
 				justify-self: start;
 				padding-inline: var(--spacing-lg);
@@ -97,9 +97,9 @@ header {
 			}
 	}
 
-	@media (width > 520px){
+	@media (width > 390px){
 			ol{
-				grid-template-columns: 1fr repeat(3, var(--font-size-xxl));
+				grid-template-columns: 1fr repeat(3, var(--font-size-xl));
 			}
 	}
 
