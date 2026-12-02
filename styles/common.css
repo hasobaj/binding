@@ -62,7 +62,7 @@ html{
 
 	ol{
 		display: grid;
-		grid-template-columns: 1fr repeat(3, var(--font-size-xl));
+		grid-template-columns: 1fr repeat(3, var(--font-size-lg));
 		gap: var(--spacing-sm);
 		align-items: center;
 
