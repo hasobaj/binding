@@ -160,6 +160,7 @@ section h2{
 
 blockquote{
 	margin-block: var(--spacing-xxl);
+	margin-inline: var(--spacing-xxl);
 	padding-inline: var(--spacing-md);
 	display: grid;
 	font-size: var(--font-size-md);
@@ -171,6 +172,22 @@ blockquote{
 		background: var(--color-main);
 		border-radius: 99rem;
 	}
+}
+
+.text-highlight{
+	font-family: var(--font-highlight);
+	font-size: var(--font-size-xl);
+	text-align: center;
+	padding: var(--spacing-xl);
+	line-height: var(--spacing-lg);
+}
+
+strong{
+	color: var(--color-secondary);
+	background-color: var(--color-main);
+	padding-inline: var(--spacing-sm);
+	margin-inline: var(--spacing-sm);
+	border-radius: 99rem;
 }
 
 footer{
@@ -196,6 +213,8 @@ footer{
 		grid-column: 2;
 	}
 }
+
+
 	/* li {
 		padding: var(--font-size-sm);
 		text-transform: uppercase;
