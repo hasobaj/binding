@@ -10,7 +10,7 @@
 --font-size-base: clamp(1.2rem, 3vw, 1.5rem);
 --font-size-sm: calc(var(--font-size-base)*0.75);
 --font-size-md: var(--font-size-base);
---font-size-lg: calc(var(--font-size-base)*1.5);
+--font-size-lg: calc(var(--font-size-base)*1.25);
 --font-size-xl: calc(var(--font-size-base)*2);
 --font-size-xxl: calc(var(--font-size-base)*3);
 --font-size-xxxl: calc(var(--font-size-base)*4);
@@ -23,7 +23,7 @@
 --spacing-md: var(--spacing-base);
 --spacing-lg: calc(var(--spacing-base)*1.5);
 --spacing-xl: calc(var(--spacing-base)*2);
---spacing-xxl: calc(var(--spacing-base)*4);
+--spacing-xxl: calc(var(--spacing-base)*2.5);
 --spacing-xxxl: calc(var(--spacing-base)*7);
 }
 
@@ -129,6 +129,17 @@ h2, hgroup 	p{
 	font-size: var(--font-size-h2);
 	line-height: var(--spacing-lg);
 	text-transform: uppercase;
+	}
+
+section h2{
+	position: sticky;
+	top: var(--spacing-xxl);
+	color: var(--color-secondary);
+	font-size: var(--font-size-lg);
+	background-color: var(--color-main);
+	border-radius: 99rem;
+	padding-block: var(--spacing-sm);
+	padding-inline: var(--spacing-md);
 	}
 
 .article-nav{
