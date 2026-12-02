@@ -158,8 +158,9 @@ section h2{
 
 }
 
+/* statement */
 blockquote{
-	margin-block: var(--spacing-xxl);
+	margin-block: var(--spacing-xxxl);
 	margin-inline: var(--spacing-xxl);
 	padding-inline: var(--spacing-md);
 	display: grid;
@@ -174,12 +175,23 @@ blockquote{
 	}
 }
 
+/* callout */
 .text-highlight{
 	font-family: var(--font-highlight);
 	font-size: var(--font-size-xl);
 	text-align: center;
 	padding: var(--spacing-xl);
 	line-height: var(--spacing-lg);
+}
+
+/* observation */
+.text-highlight-2{
+	text-align: center;
+	border: solid var(--color-main) var(--spacing-sm);
+	padding-inline: var(--spacing-xxxl);
+	padding-block: var(--spacing-xl);
+	margin-block: var(--spacing-xxxl);
+	border-radius: 99rem;
 }
 
 strong{
@@ -234,7 +246,7 @@ footer{
 		}
 } */
 
-nav {
+/* nav {
 	overflow-x: auto;
 
 	ul{
@@ -247,7 +259,7 @@ nav {
 		align-items: center;
 		justify-content: center;
 
-		text-transform: uppercase; */
+		text-transform: uppercase; */ */
 		/* border: var(--color-main) solid 0.2rem; */
 		/* box-sizing: border-box; */
 		/* font-size: var(--font-size-lg);
@@ -328,19 +340,19 @@ a{
 /* page stuff now, done with components */
 
 /* atom */
-.title {
+/* .title { */
 	/* what is the base styling for a title without spacing */
 }
 
-.callout {
+/* .callout {
 	some border
 	some color
 	a lil padding, but no margin
-}
+} */
 
 /* components */
-.main-heading {
-	.title {
+/* .main-heading { */
+	/* .title {
 		margin-block: x
 	}
 }
@@ -349,7 +361,7 @@ a{
 	.callout {
 		margin-block
 	}
-}
+} */
 
 .link{
 	text-decoration: underline;
