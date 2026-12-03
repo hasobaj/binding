@@ -46,6 +46,13 @@ html{
 	line-height: var(--spacing-xl);
 }
 
+:focus-visible{
+	outline-color: var(--color-main);
+	outline-offset: 0.25em;
+	outline-style: solid;
+	outline-width: 0.2rem;
+}
+
 body{
 	margin: clamp(var(--spacing-md), 4vw, var(--spacing-xxl));
 }
