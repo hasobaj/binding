@@ -19,6 +19,6 @@
 		}
 	}
 
-section h2, strong, #footerbutton, article-nav li, blockquote::before, .text-highlight-2{
+section h2, strong, #footerbutton, .article-nav li, blockquote::before, .text-highlight-2{
 		border-radius: var(--radius-round);
 }
