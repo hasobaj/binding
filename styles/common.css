@@ -25,6 +25,7 @@
 --spacing-xxxl: calc(var(--spacing-base)*7);
 
 --radius-round: 99rem;
+--radius-corner: 1cap;
 }
 
 @font-face{

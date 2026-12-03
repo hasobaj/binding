@@ -9,6 +9,11 @@
 		}
 	}
 
-section h2, strong, #footerbutton, .article-nav li, blockquote::before, .text-highlight-2{
+section h2, #footerbutton, .article-nav li, blockquote::before, .text-highlight-2{
 		border-radius: 0 var(--radius-round) var(--radius-round) var(--radius-round);
 }
+
+strong{
+	border-radius: 0 var(--radius-corner) var(--radius-corner) var(--radius-corner);
+}
+
