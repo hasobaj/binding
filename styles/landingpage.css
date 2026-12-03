@@ -1,101 +1,75 @@
-h1{
-	font-family: var(--font-main);
-	font-size: var(--font-size-xxl);
-	line-height: var(--spacing-lg);
-	text-transform: uppercase;
+header{
+	padding-block-start: var(--spacing-xxxl);
+	block-size: auto;
 
-	span{
-		font-family: var(--font-highlight);
+	h1{
+		font-size: var(--font-size-xxl);
+	}
+
+	hgroup p {
+		margin-block-start: var(--spacing-sm);
+		line-height: var(--spacing-lg);
 	}
 }
 
-hgroup{
-	padding: var(--spacing-md);
-		p{
-			margin-block-start: var(--spacing-lg);
-		}
+main{
+	margin-block-start: var(--spacing-lg);
+
+	> * + *{
+		margin-block-start:var(--spacing-lg);
+	}
 }
 
-nav {
+details{
+	font-size: var(--font-size-sm);
+
+	summary{
+		text-decoration: underline;
+		cursor: pointer;
+	}
+
+	p{
+		margin-block-start: var(--spacing-md);
+	}
+}
+
+nav{
+	margin-block: var(--spacing-xxxl);
+	margin-inline: calc(var(--spacing-lg)*-1);
+	padding-inline: var(--spacing-xxl);
 	overflow-x: auto;
 
 	ul{
 		display: flex;
-		flex-direction: row;
+		gap: var(--spacing-md);
 	}
 
 	li{
-		display: flex;
-		align-items: center;
-		justify-content: center;
-
-		text-transform: uppercase;
-		font-size: var(--font-size-lg);
-		color: var(--color-secondary);
+		flex-shrink: 0;
 		background-color: var(--color-main);
+		color: var(--color-secondary);
 		text-align: center;
-		margin: var(--spacing-md);
-		padding: var(--spacing-xxl);
+		text-transform: uppercase;
+
 		&:first-child{
-			border-radius: 99rem;
+			border-radius: var(--radius-round);
 		}
 
 		&:nth-child(2){
-			border-radius: 0 99rem 99rem 99rem;
+			border-radius: 0 var(--radius-round) var(--radius-round) var(--radius-round);
 		}
 
 		&:last-child{
-			border-radius: 99rem 0 0 99rem;
+			border-radius: var(--radius-round) 0 0 var(--radius-round);
 		}
 
 		a{
-			text-decoration: none;
+			display: block;
+			padding-inline: var(--spacing-xxl);
+			padding-block: var(--spacing-xxxl);
+			font-size: var(--font-size-lg);
 		}
 	}
 }
 
-p{
-	margin-block-start: var(--spacing-lg);
-}
 
-blockquote{
-	border-inline-start: 0.4rem solid var(--color-main);
-	border-radius: 0.4rem;
-	padding-inline: var(--spacing-md);
-}
-
-a{
-	text-decoration: underline;
-}
-
-
-@media (width > 900px){
-
-	hgroup{
-		position: sticky;
-		top: 15vh;
-	}
-
-	header{
-	display: grid;
-	grid-template-columns: 1fr 1fr;
-	gap: var(--spacing-xl);
-	min-height: 100vh;
-	align-items: start;
-	}
-
-	h1{
-		font-size: var(--font-size-xxxl);
-	}
-
-	nav {
-
-		ul{
-			flex-direction: column;
-
-			li{
-				font-size: var(--font-size-xl);
-			}
-		}
-	}
-}
