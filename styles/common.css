@@ -78,6 +78,18 @@ body{
 				&:not(:first-child){
 					aspect-ratio: 1;
 				}
+
+				&:nth-child(2){
+					border-radius: var(--radius-round);
+				}
+
+				&:nth-child(3){
+					border-radius: 0 var(--radius-round) var(--radius-round) var(--radius-round);
+				}
+
+				&:last-child{
+					border-radius: var(--radius-round) 0 0 var(--radius-round);
+				}
 		}
 	}
 }
