@@ -109,7 +109,6 @@ header{
 	align-content: center;
 }
 
-
 hgroup{
 	margin-block-end: var(--spacing-xl);
 }
@@ -202,6 +201,10 @@ strong{
 	border-radius: 99rem;
 }
 
+.link{
+	text-decoration: underline;
+}
+
 footer{
 	margin-block: var(--font-size-xxl);
 
@@ -219,6 +222,17 @@ footer{
 	align-items: end;
 }
 
+main > * + *{
+	margin-block-start: var(--spacing-xxxl);
+}
+
+section > h2 + p{
+	margin-block-start: var(--spacing-lg);
+}
+
+section > p + p{
+	margin-block-start: var(--spacing-lg);
+}
 
 @media (width > 1000px) {
 
@@ -239,158 +253,4 @@ footer{
 			grid-column: 2;
 		}
 	}
-}
-
-
-	/* li {
-		padding: var(--font-size-sm);
-		text-transform: uppercase;
-		border: var(--color-secondary) solid 0.05rem;
-		border-radius: 2rem;
-		color: var(--color-secondary);
-		background-color: var(--color-main);
-		text-align: center;
-
-	} */
-}
-
-/* hgroup{
-	padding: var(--spacing-md);
-		p{
-			margin-block-start: var(--spacing-lg);
-		}
-} */
-
-/* nav {
-	overflow-x: auto;
-
-	ul{
-		display: flex;
-		flex-direction: row;
-	}
-
-	li{
-		display: flex;
-		align-items: center;
-		justify-content: center;
-
-		text-transform: uppercase; */ */
-		/* border: var(--color-main) solid 0.2rem; */
-		/* box-sizing: border-box; */
-		/* font-size: var(--font-size-lg);
-		color: var(--color-secondary);
-		background-color: var(--color-main);
-		text-align: center;
-		margin: var(--spacing-md);
-		padding: var(--spacing-xxl); */
-		/* inline-size: 80vw; */
-		/* block-size: 80vh; */
-
-		/* &:first-child{
-			border-radius: 99rem;
-		}
-
-		&:nth-child(2){
-			border-radius: 0 99rem 99rem 99rem;
-		}
-
-		&:last-child{
-			border-radius: 99rem 0 0 99rem;
-		}
-
-		a{
-			text-decoration: none;
-		}
-	}
-} */
-
-/* p{
-	margin-block-start: var(--spacing-lg);
-}
-
-blockquote{
-	border-inline-start: 0.4rem solid var(--color-main);
-	border-radius: 0.4rem;
-	padding-inline: var(--spacing-md);
-}
-
-a{
-	text-decoration: underline;
-}
-
-
-@media (width > 900px){
-
-	hgroup{
-		position: sticky;
-		top: 15vh;
-	}
-
-	header{
-	display: grid;
-	grid-template-columns: 1fr 1fr;
-	gap: var(--spacing-xl);
-	min-height: 100vh;
-	align-items: start;
-	}
-
-	h1{
-		font-size: var(--font-size-xxxl);
-	}
-
-	nav {
-
-		ul{
-			flex-direction: column;
-
-			li{
-				/* block-size: 80vh; */
-				/* font-size: var(--font-size-xl); */
-			}
-		}
-	}
-}
-
-
-/* page stuff now, done with components */
-
-/* atom */
-/* .title { */
-	/* what is the base styling for a title without spacing */
-}
-
-/* .callout {
-	some border
-	some color
-	a lil padding, but no margin
-} */
-
-/* components */
-/* .main-heading { */
-	/* .title {
-		margin-block: x
-	}
-}
-
-.base-section {
-	.callout {
-		margin-block
-	}
-} */
-
-.link{
-	text-decoration: underline;
-}
-
-
-main > * + *{
-	margin-block-start: var(--spacing-xxxl);
-}
-
-section > h2 + p{
-	margin-block-start: var(--spacing-lg);
-}
-
-section > p + p{
-	margin-block-start: var(--spacing-lg);
 }
