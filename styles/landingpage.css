@@ -88,18 +88,21 @@ details{
 		margin-block: var(--spacing-xxl);
 		inline-size: fit-content;
 
+		img{
+			inline-size: 1cap;
+		}
 	}
 
-	p{
-		margin-block-start: var(--spacing-xxl);
-		text-align: center;
-	}
-
-	img{
+	> img{
 		display: block;
 		inline-size: 60%;
 		margin-inline: auto;
 		margin-block: var(--spacing-xxxl);
+	}
+
+		p{
+		margin-block-start: var(--spacing-xxl);
+		text-align: center;
 	}
 }
 
