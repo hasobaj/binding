@@ -1,10 +1,12 @@
 header{
-	padding-block-start: var(--spacing-xxxl);
 	block-size: auto;
 
-	hgroup p {
-		margin-block-start: var(--spacing-sm);
-		line-height: var(--spacing-lg);
+	hgroup{
+		margin-block: var(--spacing-xxxl);
+		p {
+			margin-block: var(--spacing-sm);
+			line-height: var(--spacing-lg);
+			}
 	}
 }
 
@@ -60,15 +62,15 @@ nav{
 
 		a{
 			display: block;
-			padding-inline: var(--spacing-xxl);
-			padding-block: var(--spacing-xxxl);
+			padding-inline: var(--spacing-xl);
+			padding-block: calc((var(--spacing-xxl) + var(--spacing-xxxl))/2);
 			font-size: var(--font-size-h2);
 			line-height: var(--spacing-lg);
 		}
 	}
 }
 
-@media (width > 900px){
+@media (width > 1100px){
 	body{
 		display: grid;
 		grid-template-columns: 1fr 1fr;
