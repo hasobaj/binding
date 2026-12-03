@@ -23,6 +23,8 @@
 --spacing-xl: calc(var(--spacing-base)*2);
 --spacing-xxl: calc(var(--spacing-base)*2.5);
 --spacing-xxxl: calc(var(--spacing-base)*7);
+
+--radius-round: 99rem;
 }
 
 @font-face{
@@ -76,21 +78,6 @@ body{
 				&:not(:first-child){
 					aspect-ratio: 1;
 				}
-
-				&:nth-child(2){
-					color: var(--color-main);
-					background-color: var(--color-secondary);
-					border: solid var(--color-main) 0.15rem;
-					border-radius: 99rem;
-				}
-
-				&:nth-child(3){
-					border-radius: 0 99rem 99rem 99rem;
-				}
-
-				&:last-child{
-					border-radius: 99rem 0 0 99rem;
-				}
 		}
 	}
 }
@@ -114,7 +101,7 @@ h1{
 	}
 }
 
-h2, hgroup 	p{
+h2, hgroup p{
 	font-size: var(--font-size-h2);
 	line-height: var(--spacing-lg);
 	text-transform: uppercase;
@@ -131,7 +118,6 @@ section{
 		color: var(--color-secondary);
 		font-size: var(--font-size-lg);
 		background-color: var(--color-main);
-		border-radius: 99rem;
 		padding-block: var(--spacing-sm);
 		padding-inline: var(--spacing-md);
 		text-transform: none;
@@ -154,7 +140,6 @@ section{
 		font-size: var(--font-size-md);
 		background-color: var(--color-main);
 		color: var(--color-secondary);
-		border-radius: 99rem;
 		text-align: center;
 		padding: var(--spacing-sm);
 		margin-block: var(--spacing-sm);
@@ -176,7 +161,6 @@ blockquote{
 	&::before{
 		content: "";
 		background: var(--color-main);
-		border-radius: 99rem;
 	}
 }
 
@@ -196,7 +180,6 @@ blockquote{
 	padding-inline: var(--spacing-xxxl);
 	padding-block: var(--spacing-xl);
 	margin-block: var(--spacing-xxxl);
-	border-radius: 99rem;
 }
 
 strong{
@@ -204,7 +187,6 @@ strong{
 	background-color: var(--color-main);
 	padding-inline: var(--spacing-sm);
 	margin-inline: var(--spacing-sm);
-	border-radius: 99rem;
 }
 
 .link{
@@ -223,7 +205,6 @@ footer{
 	background-color: var(--color-main);
 	padding-inline: var(--spacing-lg);
 	padding-block: var(--spacing-sm);
-	border-radius: 99rem;
 	}
 }
 
