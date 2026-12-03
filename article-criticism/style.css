@@ -11,6 +11,7 @@
 
 header{
 	text-align: center;
+	/* overrides to fit content */
 	block-size: auto;
 	margin-block-end: var(--spacing-xxxl);
 
@@ -18,6 +19,7 @@ header{
 		margin-block: var(--spacing-xxl);
 		line-height: calc(var(--spacing-md)*1.2);
 
+		/* higlighted part placed on seperate line */
 		span{
 			display: block;
 		}
@@ -30,7 +32,7 @@ header{
 
 	> * + * {
 		margin-block-start: var(--spacing-xl);
-		max-inline-size: 60ch;
+		max-inline-size: var(--text-width);
 		margin-inline: auto;
 	}
 }
