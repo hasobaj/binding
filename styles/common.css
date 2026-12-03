@@ -71,6 +71,7 @@ body{
 			font-size: var(--font-size-sm);
 			color: var(--color-secondary);
 			background-color: var(--color-main);
+			border: solid var(--color-main) 0.15rem;
 			text-align: center;
 			display: grid;
 			align-items: center;
@@ -161,6 +162,7 @@ section{
 		background-color: var(--color-main);
 		color: var(--color-secondary);
 		text-align: center;
+		border: solid var(--color-main) 0.15rem;
 		padding: var(--spacing-sm);
 		margin-block: var(--spacing-sm);
 	}
@@ -251,4 +253,10 @@ footer{
 			grid-column: 2;
 		}
 	}
+}
+
+nav li:hover{
+	background-color: var(--color-secondary);
+	color: var(--color-main);
+	border: solid var(--color-main) 0.15rem;
 }
