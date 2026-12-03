@@ -163,7 +163,7 @@ section{
 /* statement */
 blockquote{
 	margin-block: var(--spacing-xxxl);
-	margin-inline: var(--spacing-xxl);
+	margin-inline: var(--spacing-sm);
 	padding-inline: var(--spacing-md);
 	display: grid;
 	font-size: var(--font-size-md);
@@ -182,7 +182,7 @@ blockquote{
 	font-family: var(--font-highlight);
 	font-size: var(--font-size-xl);
 	text-align: center;
-	padding: var(--spacing-xl);
+	padding: var(--spacing-lg);
 	line-height: var(--spacing-lg);
 }
 
