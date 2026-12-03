@@ -2,10 +2,6 @@ header{
 	padding-block-start: var(--spacing-xxxl);
 	block-size: auto;
 
-	h1{
-		font-size: var(--font-size-xxl);
-	}
-
 	hgroup p {
 		margin-block-start: var(--spacing-sm);
 		line-height: var(--spacing-lg);
@@ -21,7 +17,6 @@ main{
 }
 
 details{
-	font-size: var(--font-size-sm);
 
 	summary{
 		text-decoration: underline;
@@ -67,9 +62,39 @@ nav{
 			display: block;
 			padding-inline: var(--spacing-xxl);
 			padding-block: var(--spacing-xxxl);
-			font-size: var(--font-size-lg);
+			font-size: var(--font-size-h2);
+			line-height: var(--spacing-lg);
 		}
 	}
 }
 
+@media (width > 900px){
+	body{
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: var(--spacing-xxxl);
+		align-items: start;
+	}
+
+	main{
+		position: sticky;
+		top: 0;
+		align-content: center;
+		margin-block-start: 0;
+
+		header{
+			padding-block-start: var(--spacing-xxl);
+		}
+	}
+
+	nav{
+		margin-block: 0;
+		overflow-x: visible;
+
+		ul{
+			flex-direction: column;
+			gap: var(--spacing-xl);
+		}
+	}
+}
 
