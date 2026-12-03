@@ -122,9 +122,9 @@ hgroup{
 }
 
 h1{
-		font-size: var(--font-size-h1);
-		line-height: var(--spacing-lg);
-		text-transform: uppercase;
+	font-size: var(--font-size-h1);
+	line-height: var(--spacing-lg);
+	text-transform: uppercase;
 
 	span{
 		font-family: var(--font-highlight);
